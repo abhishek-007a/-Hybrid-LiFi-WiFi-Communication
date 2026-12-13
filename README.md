@@ -11,3 +11,10 @@ This repository contains the ESP32 transmitter and receiver sketches.
 5. Open each `.ino` sketch in Arduino IDE and upload it to the corresponding ESP32.
 
 Do not publish Wi-Fi credentials, private network details, API keys, or other secrets.
+## Requirements
+
+* ESP32 development boards (Transmitter and Receiver)
+
+\* Arduino IDE
+
+* Required ESP32 board drivers
