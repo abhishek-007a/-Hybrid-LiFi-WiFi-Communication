@@ -84,7 +84,7 @@ ESP32 A ↔ Wi-Fi ↔ ESP32 B
 
 The following image shows the implemented hardware prototype using two ESP32 development boards and breadboard-based circuits.
 
-![Hybrid LiFi-WiFi Hardware Prototype](images/prototype.jpg)
+![Hybrid LiFi-WiFi Hardware Prototype](images)
 
 ## 🌍 Potential Applications
 
