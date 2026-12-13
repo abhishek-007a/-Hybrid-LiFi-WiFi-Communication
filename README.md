@@ -19,9 +19,9 @@ The ESP32 monitors the communication link and manages the switching between LiFi
 Do not publish Wi-Fi credentials, private network details, API keys, or other secrets.
 
 ## Requirements
-. ESP32 development boards (Transmitter and Receiver)
-. Arduino IDE
-. Required ESP32 board drivers
+1. ESP32 development boards (Transmitter and Receiver)
+2. Arduino IDE
+3. Required ESP32 board drivers
 
 ## 🎯 Objectives
 
