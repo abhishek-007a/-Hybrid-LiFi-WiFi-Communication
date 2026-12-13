@@ -67,7 +67,7 @@ ESP32 A ↔ Wi-Fi ↔ ESP32 B
 
 - Arduino IDE
 - ESP32 Board Package
-- C/C++ (Arduino Framework)
+- C (Arduino Framework)
 
 ## 🔄 Working Principle
 
