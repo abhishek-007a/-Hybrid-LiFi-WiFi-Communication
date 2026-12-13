@@ -136,7 +136,13 @@ Hybrid-LiFi-WiFi-Communication/
 └── README.md
 ```
 
-## 👥 Project Team
+### My contribution
+### ESP32 Transmitter Development
+
+- Developed the ESP32-based transmitter module.
+- Implemented message processing and transmission logic.
+- Integrated visible LED-based LiFi downlink communication.
+- Worked on Wi-Fi connectivity as part of the hybrid communication system.
 
 ## 👥 Project Team & Contributions
 
@@ -148,8 +154,8 @@ Each member contributed to different aspects of the system, including hardware d
 
 | Team Member | Contribution |
 |---|---|
-| Abhishek S | ESP32 Programming and System Integration |
-| Ashwanth A | Hardware Development and Circuit Implementation |
+| Abhishek S | ESP32 Transmitter Development |
+| Ashwanth A | ESP32 Receiver Development |
 | Abhiram KJ | Visible Light Communication (LiFi) |
 | Adwaith P | Infrared (IR) Uplink Communication |
 | Anandhu M Nair | Wi-Fi Integration and Automatic Switching |
