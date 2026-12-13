@@ -16,12 +16,12 @@ The ESP32 monitors the communication link and manages the switching between LiFi
 3. Set receiverIP to the receiver ESP32's local IP address.
 4. Keep secrets.h private. It is excluded by .gitignore.
 5. Open each .ino sketch in Arduino IDE and upload it to the corresponding ESP32.
-6. Do not publish Wi-Fi credentials, private network details, API keys, or other secrets.
+Do not publish Wi-Fi credentials, private network details, API keys, or other secrets.
 
 ## Requirements
-ESP32 development boards (Transmitter and Receiver)
-Arduino IDE
-Required ESP32 board drivers
+. ESP32 development boards (Transmitter and Receiver)
+. Arduino IDE
+. Required ESP32 board drivers
 
 ## 🎯 Objectives
 
