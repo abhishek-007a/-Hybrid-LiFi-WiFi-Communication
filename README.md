@@ -80,12 +80,6 @@ ESP32 A ↔ Wi-Fi ↔ ESP32 B
 7. ESP32 A processes the received uplink data.
 8. Wi-Fi provides an alternative communication channel when the primary optical link becomes unavailable.
 
-## 📷 Hardware Prototype
-
-The following image shows the implemented hardware prototype using two ESP32 development boards and breadboard-based circuits.
-
-![Hybrid LiFi-WiFi Hardware Prototype](images)
-
 ## 🌍 Potential Applications
 
 - Smart Classrooms
